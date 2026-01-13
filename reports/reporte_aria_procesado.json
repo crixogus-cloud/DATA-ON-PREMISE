@@ -1,0 +1,2603 @@
+{
+  "report_title": "Reporte Operativo Aria Operations",
+  "generated_at": "2026-01-13T00:46:01.000379",
+  "total_tenants": 28,
+  "tenants": [
+    {
+      "tenant": "-",
+      "resources": {
+        "total_vms": 64,
+        "vms_on": 14,
+        "vms_off": 50,
+        "total_vcpu": 224,
+        "total_ram_gb": 632.4,
+        "total_disk_gb": 64773.0
+      },
+      "vms_list": [
+        {
+          "Name": "C4-51b53a6a-34c9-4e62-af42-b612fe0e5a86 (910568c2-e589-4683-849e-c54d50becfdd)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "60 MB",
+          "Creation Date": "Jan 5, 2026, 12:59:15 PM"
+        },
+        {
+          "Name": "C4-6050b691-cfab-48ce-a623-90b679f982ab (ca535025-5476-4eb3-b542-424b51a2e2d0)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Jan 9, 2026, 5:18:30 PM"
+        },
+        {
+          "Name": "C4-792d9734-3f28-431e-b1e0-5fb1277e279f (51fbf665-d6e1-4b81-b831-a90ff9d5fa0e)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "36 MB",
+          "Creation Date": "Dec 29, 2025, 3:19:09 PM"
+        },
+        {
+          "Name": "C4-9040a5d3-f226-4e24-9660-2cb91e0ad3a7 (add07f9b-6f60-4310-b1b0-e3be83bdcae5)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "36 MB",
+          "Creation Date": "Jan 12, 2026, 1:58:09 PM"
+        },
+        {
+          "Name": "C4-924b6038-83cd-41c3-88a3-9a3b58d8d342 (5b5bd57f-3da5-4b2b-bda2-821b4240d915)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Dec 29, 2025, 4:19:42 PM"
+        },
+        {
+          "Name": "C4-c23437f1-7c88-4207-b8e9-e88197d61215 (84366d18-f2b6-4431-bd8f-446daf86cef5)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "36 MB",
+          "Creation Date": "Dec 30, 2025, 10:17:48 AM"
+        },
+        {
+          "Name": "C4-f8548b35-d2f7-4622-9fba-3b58c281ce47 (d6102acf-56d9-46cd-8d6e-d37a3e25bb5d)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "36 MB",
+          "Creation Date": "Jan 6, 2026, 3:19:16 PM"
+        },
+        {
+          "Name": "CentOS9Servex-KkbH",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "7.93 GB",
+          "Creation Date": "Sep 23, 2025, 10:23:04 AM"
+        },
+        {
+          "Name": "Debian-12.12-LYfc",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.22 GB",
+          "Creation Date": "Nov 7, 2025, 1:19:26 AM"
+        },
+        {
+          "Name": "FortiManager-VM-5Unn",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "680 MB",
+          "Creation Date": "Dec 10, 2025, 3:09:56 PM"
+        },
+        {
+          "Name": "geotecprueba",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Dec 11, 2025, 2:04:01 PM"
+        },
+        {
+          "Name": "pa-vm-ngfw-01",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "52.32 GB",
+          "Creation Date": "Aug 13, 2025, 6:12:17 PM"
+        },
+        {
+          "Name": "PORTAL PROVEEDOR PRD 37",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "63.79 GB",
+          "Creation Date": "Oct 11, 2025, 5:06:40 AM"
+        },
+        {
+          "Name": "PRD-Sistema Put To Wall |0.201",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "131.35 GB",
+          "Creation Date": "Jul 12, 2023, 5:31:26 AM"
+        },
+        {
+          "Name": "PRUEBA-SOLIS-FsXU",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "13.6 GB",
+          "Creation Date": "Nov 17, 2025, 9:36:56 PM"
+        },
+        {
+          "Name": "PRUEBA-SOLIS-yOy7",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "13.6 GB",
+          "Creation Date": "Nov 17, 2025, 9:05:37 PM"
+        },
+        {
+          "Name": "REDHATVCPOSE-T57W",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.49 GB",
+          "Creation Date": "Oct 11, 2025, 9:01:26 PM"
+        },
+        {
+          "Name": "RH92-Template",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "6.38 GB",
+          "Creation Date": "Dec 21, 2023, 1:00:32 PM"
+        },
+        {
+          "Name": "RH92-Template-AFYe",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "6.38 GB",
+          "Creation Date": "Jul 12, 2024, 10:48:54 AM"
+        },
+        {
+          "Name": "sbc-F7.40A.500.781-vmware-6.7",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "9.77 GB",
+          "Creation Date": "Jun 25, 2025, 12:20:34 PM"
+        },
+        {
+          "Name": "SERV RELAY | 0.136",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "7.78 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "silverpeak-lTrz",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.48 GB",
+          "Creation Date": "Jul 5, 2025, 1:09:19 AM"
+        },
+        {
+          "Name": "SRV-DB04",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 16,
+          "RAM | Asignada": 64.0,
+          "DISCO ASIGNADO": "4.78 TB",
+          "Creation Date": "Nov 19, 2025, 12:32:48 PM"
+        },
+        {
+          "Name": "SRV-DB04-NEW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 64.0,
+          "DISCO ASIGNADO": "10.41 TB",
+          "Creation Date": "Dec 1, 2025, 7:33:46 PM"
+        },
+        {
+          "Name": "SRV-DBXFRAME2",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "1.75 TB",
+          "Creation Date": "Nov 19, 2025, 7:17:53 PM"
+        },
+        {
+          "Name": "SRV-DCCABINA-hpc",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 3,
+          "RAM | Asignada": 80.0,
+          "DISCO ASIGNADO": "108 GB",
+          "Creation Date": "Dec 3, 2025, 6:17:06 PM"
+        },
+        {
+          "Name": "SRV-FS05-NEW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "9.5 TB",
+          "Creation Date": "Dec 1, 2025, 6:23:02 PM"
+        },
+        {
+          "Name": "SRV-Migracion",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "1.89 TB",
+          "Creation Date": "Oct 22, 2025, 10:43:13 AM"
+        },
+        {
+          "Name": "SRV03-NEW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "1.27 TB",
+          "Creation Date": "Dec 10, 2025, 3:31:19 PM"
+        },
+        {
+          "Name": "Srv_VulcanoProdV2",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 10,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "375 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVFS09-NEW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "9.26 TB",
+          "Creation Date": "Dec 11, 2025, 10:43:05 AM"
+        },
+        {
+          "Name": "SVR-ADDS02 | 0.10",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "99.98 GB",
+          "Creation Date": "Apr 29, 2025, 3:37:16 AM"
+        },
+        {
+          "Name": "TEST-CRIXO-REDHAT1-znKZ",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "6.97 GB",
+          "Creation Date": "Oct 19, 2025, 9:49:51 PM"
+        },
+        {
+          "Name": "TEST-NOTEST-0krd",
+          "POWER ON/OFF": "Suspended",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.41 GB",
+          "Creation Date": "Oct 23, 2025, 11:26:42 AM"
+        },
+        {
+          "Name": "TEST_WIN2025",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "20.95 GB",
+          "Creation Date": "Sep 2, 2025, 11:26:45 AM"
+        },
+        {
+          "Name": "testdebian2",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.26 GB",
+          "Creation Date": "Jan 8, 2026, 4:44:33 PM"
+        },
+        {
+          "Name": "TESTJKOB-xSTL",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.05 GB",
+          "Creation Date": "Nov 7, 2025, 5:02:06 AM"
+        },
+        {
+          "Name": "TESTNEWRH9-v0xK",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "6.38 GB",
+          "Creation Date": "Oct 23, 2025, 11:24:28 AM"
+        },
+        {
+          "Name": "TestWin2019VC",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "19.76 GB",
+          "Creation Date": "Oct 28, 2025, 11:13:18 AM"
+        },
+        {
+          "Name": "TestWin2019VC-SmO1 (368064bc-c7a9-4bc2-bc95-1a5e9826fc13)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "13.29 GB",
+          "Creation Date": "Oct 28, 2025, 11:39:29 AM"
+        },
+        {
+          "Name": "Ubuntu Linux Local 22/-uiq0",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.32 GB",
+          "Creation Date": "Jul 22, 2025, 10:06:23 PM"
+        },
+        {
+          "Name": "Ubuntu Linux Local 22/07",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "11.72 GB",
+          "Creation Date": "Jul 22, 2025, 9:51:10 PM"
+        },
+        {
+          "Name": "Ubuntu24-04-3-aR5g",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "8.26 GB",
+          "Creation Date": "Nov 7, 2025, 12:57:47 PM"
+        },
+        {
+          "Name": "VCD-PROV-EDGE01",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "91.71 GB",
+          "Creation Date": "Dec 18, 2023, 5:59:55 PM"
+        },
+        {
+          "Name": "VCD-PROV-EDGE02",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "91.57 GB",
+          "Creation Date": "Dec 18, 2023, 6:03:00 PM"
+        },
+        {
+          "Name": "vCLS-93f8c9bf-9e0c-4eea-afdd-a057446b22ad",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 0.12,
+          "DISCO ASIGNADO": "2.84 GB",
+          "Creation Date": "Dec 15, 2023, 12:10:05 PM"
+        },
+        {
+          "Name": "vCLS-b04f2414-8218-4a6f-bb6a-60311ab2e0de",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 0.12,
+          "DISCO ASIGNADO": "3.07 GB",
+          "Creation Date": "Dec 15, 2023, 12:09:35 PM"
+        },
+        {
+          "Name": "vCLS-c01592b8-a293-4113-ab4e-aa113b04d0d8",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 0.12,
+          "DISCO ASIGNADO": "2.92 GB",
+          "Creation Date": "Dec 15, 2023, 12:09:03 PM"
+        },
+        {
+          "Name": "VESB2BMIGRADCVES3",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "23.01 TB",
+          "Creation Date": "Oct 23, 2025, 11:14:30 AM"
+        },
+        {
+          "Name": "VESB2BREP-1-1-VCDA1",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "6.89 GB",
+          "Creation Date": "Mar 4, 2024, 8:32:45 AM"
+        },
+        {
+          "Name": "VM-PRUEBA-BIOS2-kvJG",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.05 GB",
+          "Creation Date": "Jul 22, 2024, 4:09:32 PM"
+        },
+        {
+          "Name": "VM-Test-DRP-cjlP",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "13.84 GB",
+          "Creation Date": "Jan 12, 2026, 4:45:00 PM"
+        },
+        {
+          "Name": "VM-WS2022STD-K9zZ",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.06 GB",
+          "Creation Date": "Jul 12, 2024, 10:22:06 AM"
+        },
+        {
+          "Name": "VM-WS2022STD-Qfcv",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.06 GB",
+          "Creation Date": "Oct 17, 2025, 7:50:33 PM"
+        },
+        {
+          "Name": "VMware_Cloud_Director_Availability-f54m",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "1.82 GB",
+          "Creation Date": "Oct 17, 2025, 5:15:47 PM"
+        },
+        {
+          "Name": "VMware_Cloud_Director_Availability-OV9F",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "2.16 GB",
+          "Creation Date": "Aug 12, 2025, 2:52:26 PM"
+        },
+        {
+          "Name": "vPBXAlfin_001",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "26.88 GB",
+          "Creation Date": "Jun 6, 2025, 5:56:04 PM"
+        },
+        {
+          "Name": "W2022-Template",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "13.69 GB",
+          "Creation Date": "Dec 20, 2023, 9:27:06 AM"
+        },
+        {
+          "Name": "W2022-Template-v1",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "14.44 GB",
+          "Creation Date": "Jan 11, 2024, 12:40:23 PM"
+        },
+        {
+          "Name": "WINDOWS2025_TEST",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "17.86 GB",
+          "Creation Date": "Dec 22, 2025, 6:27:36 PM"
+        },
+        {
+          "Name": "WinSv2025ENG-STND-j9j6",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "17.66 GB",
+          "Creation Date": "Sep 19, 2025, 4:22:17 PM"
+        },
+        {
+          "Name": "WinSv2025ENG-STND-Xac8",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "17.66 GB",
+          "Creation Date": "Sep 1, 2025, 7:33:03 PM"
+        },
+        {
+          "Name": "{PRODUCTNAME}-VM-n9SR",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "272 MB",
+          "Creation Date": "Jul 3, 2025, 4:51:02 PM"
+        },
+        {
+          "Name": "{PRODUCTNAME}-VM-vwrq",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "272 MB",
+          "Creation Date": "Oct 15, 2024, 3:18:38 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "AGR-CHAPI",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 0,
+        "vms_off": 1,
+        "total_vcpu": 24,
+        "total_ram_gb": 100.0,
+        "total_disk_gb": 536.5
+      },
+      "vms_list": [
+        {
+          "Name": "AGRSRVPOC01-SvkU",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 24,
+          "RAM | Asignada": 100.0,
+          "DISCO ASIGNADO": "536.5 GB",
+          "Creation Date": "Oct 25, 2024, 9:25:48 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "AJEPER",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 1,
+        "vms_off": 0,
+        "total_vcpu": 4,
+        "total_ram_gb": 8.0,
+        "total_disk_gb": 14.4
+      },
+      "vms_list": [
+        {
+          "Name": "FTG-VM-AJEPER-CID.20071287-jHRk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.36 GB",
+          "Creation Date": "Apr 7, 2025, 12:23:01 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "Bata",
+      "resources": {
+        "total_vms": 6,
+        "vms_on": 5,
+        "vms_off": 1,
+        "total_vcpu": 24,
+        "total_ram_gb": 48.0,
+        "total_disk_gb": 1294.6
+      },
+      "vms_list": [
+        {
+          "Name": "SQL_Tropi-YCTm",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "218.53 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVBTPMIR2E01-taSb",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "315.23 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVBTPMIR2E02-Hdqc",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 6,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "241.67 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVBTPMIRDC01-XORa",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "139.94 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVBTPMIRMA01-TmQs",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "366.93 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRVNAGIOSCORE-gsy3",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "12.27 GB",
+          "Creation Date": "-"
+        }
+      ]
+    },
+    {
+      "tenant": "CLARO-CATALOGO",
+      "resources": {
+        "total_vms": 10,
+        "vms_on": 2,
+        "vms_off": 8,
+        "total_vcpu": 42,
+        "total_ram_gb": 70.0,
+        "total_disk_gb": 85.9
+      },
+      "vms_list": [
+        {
+          "Name": "CentOs-9-xA0b",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 6,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "8 GB",
+          "Creation Date": "Sep 22, 2025, 8:31:33 PM"
+        },
+        {
+          "Name": "CentOS9Servex-URVu",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "8.1 GB",
+          "Creation Date": "Sep 23, 2025, 9:40:52 AM"
+        },
+        {
+          "Name": "Debian-12.12-rfpz",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.74 GB",
+          "Creation Date": "Nov 6, 2025, 11:40:30 PM"
+        },
+        {
+          "Name": "Test Debian-wPvV",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Nov 6, 2025, 2:31:45 PM"
+        },
+        {
+          "Name": "Test-Centos2-YqG3",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "7.93 GB",
+          "Creation Date": "Sep 23, 2025, 11:21:14 AM"
+        },
+        {
+          "Name": "test-ofKf",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "17.76 GB",
+          "Creation Date": "Oct 17, 2025, 8:48:56 PM"
+        },
+        {
+          "Name": "TESTNOC-V6pR",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.38 GB",
+          "Creation Date": "Nov 7, 2025, 5:23:03 AM"
+        },
+        {
+          "Name": "TESTNOC2-tiqC",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.16 GB",
+          "Creation Date": "Nov 26, 2025, 8:56:41 PM"
+        },
+        {
+          "Name": "Ubuntu-24.04.2-vq1Q",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.59 GB",
+          "Creation Date": "Nov 7, 2025, 1:49:30 AM"
+        },
+        {
+          "Name": "Ubuntu24-04-3-Ygve",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.18 GB",
+          "Creation Date": "Nov 7, 2025, 11:41:51 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "Claro-PROD",
+      "resources": {
+        "total_vms": 7,
+        "vms_on": 7,
+        "vms_off": 0,
+        "total_vcpu": 82,
+        "total_ram_gb": 188.0,
+        "total_disk_gb": 761.2
+      },
+      "vms_list": [
+        {
+          "Name": "LIMDCT3ACCV01-3Bkx",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 40.0,
+          "DISCO ASIGNADO": "483.05 GB",
+          "Creation Date": "Mar 6, 2025, 10:38:10 AM"
+        },
+        {
+          "Name": "LIMDCT3CH-S3-Eny8",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "27.55 GB",
+          "Creation Date": "Dec 4, 2024, 5:25:08 PM"
+        },
+        {
+          "Name": "LIMDCT3CHV01-V10z",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 36.0,
+          "DISCO ASIGNADO": "160.3 GB",
+          "Creation Date": "Nov 12, 2024, 4:29:35 PM"
+        },
+        {
+          "Name": "LIMDCT3CHV02-SoqL",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 36.0,
+          "DISCO ASIGNADO": "40.67 GB",
+          "Creation Date": "Nov 14, 2024, 11:57:20 AM"
+        },
+        {
+          "Name": "LIMDCT3CHV03-Nspk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 36.0,
+          "DISCO ASIGNADO": "8.53 GB",
+          "Creation Date": "Nov 14, 2024, 5:08:18 PM"
+        },
+        {
+          "Name": "vFW-DCTier3-01-ivE0",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "32.29 GB",
+          "Creation Date": "Oct 15, 2024, 3:59:52 PM"
+        },
+        {
+          "Name": "vFW-DCTier3-02-aHUW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "8.76 GB",
+          "Creation Date": "Dec 3, 2024, 4:38:42 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "DJ-Distribuidor",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 1,
+        "vms_off": 0,
+        "total_vcpu": 6,
+        "total_ram_gb": 24.0,
+        "total_disk_gb": 266.8
+      },
+      "vms_list": [
+        {
+          "Name": "DJ_SRV01-0RRw",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 24.0,
+          "DISCO ASIGNADO": "266.82 GB",
+          "Creation Date": "Feb 27, 2025, 12:45:46 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "Data_System",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 1,
+        "vms_off": 0,
+        "total_vcpu": 4,
+        "total_ram_gb": 4.0,
+        "total_disk_gb": 31.8
+      },
+      "vms_list": [
+        {
+          "Name": "vPBXAlfin-Jg3f",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "31.82 GB",
+          "Creation Date": "Jun 6, 2025, 6:09:21 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "Easy_Asset_Management",
+      "resources": {
+        "total_vms": 7,
+        "vms_on": 7,
+        "vms_off": 0,
+        "total_vcpu": 16,
+        "total_ram_gb": 18.0,
+        "total_disk_gb": 82.5
+      },
+      "vms_list": [
+        {
+          "Name": "EccProdAdm-9rLT",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.73 GB",
+          "Creation Date": "Dec 3, 2025, 6:50:30 AM"
+        },
+        {
+          "Name": "EccProdDbM-uNxx",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.94 GB",
+          "Creation Date": "Dec 3, 2025, 6:49:12 AM"
+        },
+        {
+          "Name": "EccProdPbx1-zKwk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "10.34 GB",
+          "Creation Date": "Dec 3, 2025, 9:44:10 AM"
+        },
+        {
+          "Name": "EccProdPrx1-V1Bn",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "11.62 GB",
+          "Creation Date": "Dec 3, 2025, 4:17:26 AM"
+        },
+        {
+          "Name": "NFS server-w1Th",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "10.99 GB",
+          "Creation Date": "Dec 3, 2025, 6:52:35 AM"
+        },
+        {
+          "Name": "TESTEasy-afgm",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "21.36 GB",
+          "Creation Date": "Nov 24, 2025, 12:27:39 PM"
+        },
+        {
+          "Name": "TestVM-mZjB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "8.55 GB",
+          "Creation Date": "Dec 11, 2025, 10:28:21 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "GEOTEC",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 80,
+        "total_ram_gb": 256.0,
+        "total_disk_gb": 31.7
+      },
+      "vms_list": [
+        {
+          "Name": "UBTUSRV2404LTS-Eu3f",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 40,
+          "RAM | Asignada": 128.0,
+          "DISCO ASIGNADO": "16.53 GB",
+          "Creation Date": "Nov 27, 2025, 10:43:56 AM"
+        },
+        {
+          "Name": "UBTUSRV2404LTS2-aQQy",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 40,
+          "RAM | Asignada": 128.0,
+          "DISCO ASIGNADO": "15.16 GB",
+          "Creation Date": "Nov 27, 2025, 6:43:34 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "GRP_Demo_Arequipa",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 1,
+        "vms_off": 0,
+        "total_vcpu": 4,
+        "total_ram_gb": 6.0,
+        "total_disk_gb": 39.8
+      },
+      "vms_list": [
+        {
+          "Name": "Server01-Ikuv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "39.77 GB",
+          "Creation Date": "Apr 3, 2025, 10:10:50 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "GRP_TRANSPESA",
+      "resources": {
+        "total_vms": 3,
+        "vms_on": 3,
+        "vms_off": 0,
+        "total_vcpu": 24,
+        "total_ram_gb": 58.0,
+        "total_disk_gb": 2457.3
+      },
+      "vms_list": [
+        {
+          "Name": "BD-SPRING-mmQ4",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 40.0,
+          "DISCO ASIGNADO": "874.67 GB",
+          "Creation Date": "Feb 21, 2025, 5:22:56 PM"
+        },
+        {
+          "Name": "DOMAIN-SERVER-eNu0",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "77.39 GB",
+          "Creation Date": "Mar 31, 2025, 11:13:50 AM"
+        },
+        {
+          "Name": "FILE-AMT-u7NU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 14.0,
+          "DISCO ASIGNADO": "1.47 TB",
+          "Creation Date": "Feb 21, 2025, 7:58:10 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "INVIU",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 4,
+        "total_ram_gb": 32.0,
+        "total_disk_gb": 18.9
+      },
+      "vms_list": [
+        {
+          "Name": "VM-INVIU-01-j5zX",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "9.95 GB",
+          "Creation Date": "May 27, 2025, 11:04:59 PM"
+        },
+        {
+          "Name": "VM-INVIU-02-BCDn",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "8.92 GB",
+          "Creation Date": "May 28, 2025, 5:11:52 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "Innova-Information-Tech",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 16,
+        "total_ram_gb": 32.0,
+        "total_disk_gb": 17.2
+      },
+      "vms_list": [
+        {
+          "Name": "sbc-F7.40A.500.781-kUsB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "9.45 GB",
+          "Creation Date": "Jun 25, 2025, 1:24:39 PM"
+        },
+        {
+          "Name": "sbc-F7.40A.500.781_2-cMyj",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "7.8 GB",
+          "Creation Date": "Jul 30, 2025, 5:17:57 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "KOMATSU",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 0,
+        "vms_off": 1,
+        "total_vcpu": 4,
+        "total_ram_gb": 16.0,
+        "total_disk_gb": 0.7
+      },
+      "vms_list": [
+        {
+          "Name": "FortiManager-VM-4Kex",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "680 MB",
+          "Creation Date": "Dec 22, 2025, 3:28:10 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "LPS_Ingenieria",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 10,
+        "total_ram_gb": 28.0,
+        "total_disk_gb": 1671.4
+      },
+      "vms_list": [
+        {
+          "Name": "VM-ADLPS-gBmv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "32.95 GB",
+          "Creation Date": "Nov 21, 2025, 4:54:20 PM"
+        },
+        {
+          "Name": "VM-FILE-SERVER-f30h",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "1.6 TB",
+          "Creation Date": "Jul 27, 2025, 4:11:28 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "POC_Yobel",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 8,
+        "total_ram_gb": 24.0,
+        "total_disk_gb": 4352.0
+      },
+      "vms_list": [
+        {
+          "Name": "VMYOBEL-ue5H",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "2.2 TB",
+          "Creation Date": "Oct 22, 2025, 8:40:20 PM"
+        },
+        {
+          "Name": "VMYOBEL02-60mC",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "2.05 TB",
+          "Creation Date": "Dec 12, 2025, 12:29:04 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "PROYECTO_BCRP",
+      "resources": {
+        "total_vms": 1,
+        "vms_on": 1,
+        "vms_off": 0,
+        "total_vcpu": 16,
+        "total_ram_gb": 64.0,
+        "total_disk_gb": 14.8
+      },
+      "vms_list": [
+        {
+          "Name": "VM-BCRP-SALES12-1h77",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 64.0,
+          "DISCO ASIGNADO": "14.81 GB",
+          "Creation Date": "Dec 29, 2025, 8:53:21 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "PoC_OSE",
+      "resources": {
+        "total_vms": 6,
+        "vms_on": 6,
+        "vms_off": 0,
+        "total_vcpu": 14,
+        "total_ram_gb": 36.0,
+        "total_disk_gb": 315.6
+      },
+      "vms_list": [
+        {
+          "Name": "TEST-NOTEST-eft9",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.76 GB",
+          "Creation Date": "Oct 3, 2025, 10:22:43 AM"
+        },
+        {
+          "Name": "TEST2025_WINDOWS",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "17.86 GB",
+          "Creation Date": "Nov 19, 2025, 6:56:01 PM"
+        },
+        {
+          "Name": "TESTNEWRH9-ORF3",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "46.63 GB",
+          "Creation Date": "Oct 19, 2025, 10:03:40 PM"
+        },
+        {
+          "Name": "TESTWindows1",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "17.82 GB",
+          "Creation Date": "Dec 23, 2025, 3:12:11 PM"
+        },
+        {
+          "Name": "UBUNTU SERVER_24LS-cCVP",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "204.06 GB",
+          "Creation Date": "Dec 18, 2025, 2:36:48 PM"
+        },
+        {
+          "Name": "VM-02-ykmv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "14.42 GB",
+          "Creation Date": "Feb 27, 2025, 11:13:37 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "PoC_OSE2",
+      "resources": {
+        "total_vms": 6,
+        "vms_on": 3,
+        "vms_off": 3,
+        "total_vcpu": 13,
+        "total_ram_gb": 28.0,
+        "total_disk_gb": 50.2
+      },
+      "vms_list": [
+        {
+          "Name": "hpetestvm-YWMW",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.05 GB",
+          "Creation Date": "Mar 31, 2025, 11:59:46 AM"
+        },
+        {
+          "Name": "Test_2411xx-3nCC",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Nov 24, 2025, 12:45:26 PM"
+        },
+        {
+          "Name": "TEST_windows2008r2-iVDg",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "10.17 GB",
+          "Creation Date": "Oct 29, 2025, 4:51:23 PM"
+        },
+        {
+          "Name": "testdebian-ohKD",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "9.18 GB",
+          "Creation Date": "Dec 11, 2025, 11:04:03 AM"
+        },
+        {
+          "Name": "testubuntu-ei0a",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "8.29 GB",
+          "Creation Date": "Dec 11, 2025, 12:09:09 PM"
+        },
+        {
+          "Name": "testubuntu2-uvk1",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "8.42 GB",
+          "Creation Date": "Jan 8, 2026, 4:44:44 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "QAS_DCVES",
+      "resources": {
+        "total_vms": 3,
+        "vms_on": 0,
+        "vms_off": 3,
+        "total_vcpu": 9,
+        "total_ram_gb": 18.0,
+        "total_disk_gb": 29.3
+      },
+      "vms_list": [
+        {
+          "Name": "TestLinux2-xEbi",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 5,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "8.88 GB",
+          "Creation Date": "Oct 20, 2025, 4:25:47 PM"
+        },
+        {
+          "Name": "VM-WS2022STD-Qfcv-6SHK",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "14.08 GB",
+          "Creation Date": "Oct 21, 2025, 5:44:26 PM"
+        },
+        {
+          "Name": "VMLinux01-UYcu",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "6.32 GB",
+          "Creation Date": "Nov 27, 2025, 3:32:24 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "RPP",
+      "resources": {
+        "total_vms": 19,
+        "vms_on": 16,
+        "vms_off": 3,
+        "total_vcpu": 114,
+        "total_ram_gb": 282.0,
+        "total_disk_gb": 34605.4
+      },
+      "vms_list": [
+        {
+          "Name": "Siec5-NuQ7",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 12,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "279.42 GB",
+          "Creation Date": "Nov 5, 2025, 10:22:38 PM"
+        },
+        {
+          "Name": "SRV-APP-80X5",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "111.07 GB",
+          "Creation Date": "Nov 5, 2025, 10:28:53 PM"
+        },
+        {
+          "Name": "SRV-DB05-G4Jv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "151.02 GB",
+          "Creation Date": "Nov 17, 2025, 4:13:16 PM"
+        },
+        {
+          "Name": "SRV-DBDESA-0VSu",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 64.0,
+          "DISCO ASIGNADO": "3.31 TB",
+          "Creation Date": "Nov 21, 2025, 3:42:24 AM"
+        },
+        {
+          "Name": "SRV-DBSELECTOR-7Qf0",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "284.68 GB",
+          "Creation Date": "Nov 28, 2025, 4:56:54 PM"
+        },
+        {
+          "Name": "SRV-DBSELECTOR_NEW-rOHH",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "126.89 GB",
+          "Creation Date": "Nov 28, 2025, 3:11:11 PM"
+        },
+        {
+          "Name": "SRV-DBXFRAME2-QwwT",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "1.73 TB",
+          "Creation Date": "Nov 22, 2025, 12:46:59 AM"
+        },
+        {
+          "Name": "SRV-DC1-9fRi",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "119.11 GB",
+          "Creation Date": "Oct 17, 2025, 8:03:46 PM"
+        },
+        {
+          "Name": "SRV-DC4-skyk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "63.77 GB",
+          "Creation Date": "Oct 31, 2025, 5:21:25 PM"
+        },
+        {
+          "Name": "SRV-DC7-76zu",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "62.69 GB",
+          "Creation Date": "Dec 16, 2025, 7:08:26 PM"
+        },
+        {
+          "Name": "SRV-DCCABINA7-9ELD",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "40.32 GB",
+          "Creation Date": "Dec 19, 2025, 12:02:20 PM"
+        },
+        {
+          "Name": "SRV-FS05-H9WY",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "7.15 TB",
+          "Creation Date": "Nov 5, 2025, 12:39:01 PM"
+        },
+        {
+          "Name": "SRV-FS06-NEW-9ps1",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "1.62 TB",
+          "Creation Date": "Nov 12, 2025, 6:15:30 PM"
+        },
+        {
+          "Name": "SRV-FS08-7t9e",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "9.66 TB",
+          "Creation Date": "Nov 5, 2025, 10:41:20 PM"
+        },
+        {
+          "Name": "SRV-FS09-CLON-2VmL",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "8.13 TB",
+          "Creation Date": "Nov 6, 2025, 6:03:46 PM"
+        },
+        {
+          "Name": "SRV-FTP-test-mlxh",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "36.23 GB",
+          "Creation Date": "Nov 10, 2025, 11:47:58 AM"
+        },
+        {
+          "Name": "SRV-NTP-BEEk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "19.04 GB",
+          "Creation Date": "Nov 11, 2025, 9:44:39 PM"
+        },
+        {
+          "Name": "SRV-PROCESOS-wBGT",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "60.13 GB",
+          "Creation Date": "Nov 10, 2025, 10:53:05 AM"
+        },
+        {
+          "Name": "SRV03-JnaE",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "892.6 GB",
+          "Creation Date": "Nov 5, 2025, 7:39:42 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "SCHARFF",
+      "resources": {
+        "total_vms": 49,
+        "vms_on": 46,
+        "vms_off": 3,
+        "total_vcpu": 538,
+        "total_ram_gb": 879.0,
+        "total_disk_gb": 41016.4
+      },
+      "vms_list": [
+        {
+          "Name": "Srv-SyncBackupSrvExterno-7YZe",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "30.26 GB",
+          "Creation Date": "Oct 17, 2023, 12:36:20 PM"
+        },
+        {
+          "Name": "Srv_ApiDNacionalUrbana-H4qj",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "279.92 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_Aplicaciones-agkZ",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "195.45 GB",
+          "Creation Date": "Mar 19, 2021, 5:21:51 PM"
+        },
+        {
+          "Name": "Srv_BoliviaDBFile-JCZ4",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "916.34 GB",
+          "Creation Date": "May 24, 2024, 11:14:50 AM"
+        },
+        {
+          "Name": "Srv_ColaBeetrack-ZBea",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "284.51 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_DataDevQa-Uq7S",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "708.02 GB",
+          "Creation Date": "Mar 7, 2023, 11:55:35 AM"
+        },
+        {
+          "Name": "Srv_DBBolivia-KTfU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 32,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "377.58 GB",
+          "Creation Date": "Oct 14, 2019, 10:42:04 AM"
+        },
+        {
+          "Name": "Srv_DBScireAlvisoft-O8vx",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 32,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "198.98 GB",
+          "Creation Date": "Oct 21, 2020, 10:55:01 PM"
+        },
+        {
+          "Name": "Srv_DBSintad-g069",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "161.08 GB",
+          "Creation Date": "Aug 1, 2023, 4:44:02 PM"
+        },
+        {
+          "Name": "Srv_DBWms-BYsm",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "638.68 GB",
+          "Creation Date": "Aug 9, 2019, 12:00:22 PM"
+        },
+        {
+          "Name": "Srv_DomainController-tTpL",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 25.0,
+          "DISCO ASIGNADO": "277.08 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_Entel-BozU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "120.45 GB",
+          "Creation Date": "Oct 4, 2023, 11:15:43 AM"
+        },
+        {
+          "Name": "Srv_EntidadesAzure-lrom",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "102.48 GB",
+          "Creation Date": "Aug 18, 2023, 9:39:33 AM"
+        },
+        {
+          "Name": "Srv_FacturacionElectronicaTCI-3O8V",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "1.29 TB",
+          "Creation Date": "Jun 15, 2021, 2:52:59 PM"
+        },
+        {
+          "Name": "Srv_Fast-hvpX",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 12,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "153.54 GB",
+          "Creation Date": "Oct 9, 2024, 11:30:30 AM"
+        },
+        {
+          "Name": "Srv_File-Stjk",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "5.11 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_FileHelpDesk-YH8B",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "647.96 GB",
+          "Creation Date": "Aug 31, 2023, 12:19:57 PM"
+        },
+        {
+          "Name": "Srv_FuentesSIntegral-BVyb",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "388.03 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_FuentesVB6-z762",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 12,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "276.71 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_ImagenesNacional-AleN",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "2.08 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_Impresion-nGFF",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "133.98 GB",
+          "Creation Date": "Aug 19, 2022, 6:45:45 PM"
+        },
+        {
+          "Name": "Srv_Impresion2-ijx1",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "86.56 GB",
+          "Creation Date": "Nov 3, 2025, 5:22:16 PM"
+        },
+        {
+          "Name": "Srv_IntegracionEntel-jWQ7",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "133.7 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_MantraAplicaciones-4ZDU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "403.36 GB",
+          "Creation Date": "Jan 21, 2022, 1:34:24 PM"
+        },
+        {
+          "Name": "Srv_MarcacionRRHH-niAO",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "126.07 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_OrquestadorLurin-cxGO",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "98.65 GB",
+          "Creation Date": "Sep 7, 2023, 12:20:06 PM"
+        },
+        {
+          "Name": "Srv_PaitaAqpa-HICa",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "1.04 TB",
+          "Creation Date": "May 24, 2024, 11:07:24 AM"
+        },
+        {
+          "Name": "Srv_ReplicaContable-tf8o",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 8,
+          "RAM | Asignada": 22.0,
+          "DISCO ASIGNADO": "1.22 TB",
+          "Creation Date": "Mar 17, 2020, 4:12:12 AM"
+        },
+        {
+          "Name": "Srv_RobotsSintad-8B3U",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "410.41 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_RocketBotSaio-Tvq6",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "133.98 GB",
+          "Creation Date": "Oct 18, 2021, 4:51:24 PM"
+        },
+        {
+          "Name": "Srv_SapDev-08BG",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 15.0,
+          "DISCO ASIGNADO": "2.26 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_SapProd-r1gW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 15,
+          "RAM | Asignada": 90.0,
+          "DISCO ASIGNADO": "1.93 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_SapQa-cqSX",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 15.0,
+          "DISCO ASIGNADO": "2 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_Sftp-M3B0",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "257.79 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_SftpSap-3i6W",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 5,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "12.9 GB",
+          "Creation Date": "Nov 20, 2025, 2:45:58 PM"
+        },
+        {
+          "Name": "Srv_SftpSAP_BCP-2KYD",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "13.9 GB",
+          "Creation Date": "Jan 6, 2026, 6:45:18 PM"
+        },
+        {
+          "Name": "Srv_SimWayra-eTAR",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "372.41 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_Sintad-NJyq",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 20.0,
+          "DISCO ASIGNADO": "403.82 GB",
+          "Creation Date": "Aug 26, 2019, 12:57:45 PM"
+        },
+        {
+          "Name": "Srv_Softpad-Ya3e",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "104.57 GB",
+          "Creation Date": "Nov 13, 2020, 5:50:41 PM"
+        },
+        {
+          "Name": "Srv_Softpad2-ZJwU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "217.52 GB",
+          "Creation Date": "Jan 16, 2023, 2:59:35 PM"
+        },
+        {
+          "Name": "Srv_SP105-DYxC",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "169.62 GB",
+          "Creation Date": "Jul 9, 2020, 10:53:41 AM"
+        },
+        {
+          "Name": "Srv_VeeamBackup-dhwp",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "120.51 GB",
+          "Creation Date": "Jul 31, 2023, 9:19:04 PM"
+        },
+        {
+          "Name": "Srv_VulcanoClon-5mYt",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "3.77 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_VulcanoProd-mZXE",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 40.0,
+          "DISCO ASIGNADO": "4.62 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_VulcanoProd_W12KR2_SoloC-vxz6",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 10,
+          "RAM | Asignada": 30.0,
+          "DISCO ASIGNADO": "68.17 GB",
+          "Creation Date": "Oct 20, 2025, 5:23:30 PM"
+        },
+        {
+          "Name": "Srv_VulcanoW2k19SQL2k16-wRI9",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 10,
+          "RAM | Asignada": 30.0,
+          "DISCO ASIGNADO": "4.53 TB",
+          "Creation Date": "Nov 6, 2025, 11:14:09 AM"
+        },
+        {
+          "Name": "Srv_WebCorporativa-qbDH",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "163.51 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Srv_WmsAplicaciones-gtZO",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "601.58 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Wst_Imagenes-izal",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "659.93 GB",
+          "Creation Date": "Sep 27, 2023, 9:55:18 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "SERVEX",
+      "resources": {
+        "total_vms": 12,
+        "vms_on": 12,
+        "vms_off": 0,
+        "total_vcpu": 69,
+        "total_ram_gb": 184.0,
+        "total_disk_gb": 5688.2
+      },
+      "vms_list": [
+        {
+          "Name": "APP-ETL-DEV01-9vuD",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "126.82 GB",
+          "Creation Date": "Sep 1, 2025, 9:33:00 AM"
+        },
+        {
+          "Name": "SQL-DEV-DWH01-YCbB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "48.58 GB",
+          "Creation Date": "Aug 29, 2025, 6:27:59 PM"
+        },
+        {
+          "Name": "SQL-DEV-OMNI01-PieI",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "4.89 TB",
+          "Creation Date": "Sep 1, 2025, 9:07:19 AM"
+        },
+        {
+          "Name": "SQL-DEV-PLANT01-yeUY",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "251.12 GB",
+          "Creation Date": "Aug 29, 2025, 6:04:32 PM"
+        },
+        {
+          "Name": "SRVBDOMNILIMA-k6MV",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 5,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "28.53 GB",
+          "Creation Date": "Sep 12, 2025, 5:08:13 PM"
+        },
+        {
+          "Name": "SRVDESLL-41Ux",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "33.42 GB",
+          "Creation Date": "Sep 15, 2025, 5:10:52 PM"
+        },
+        {
+          "Name": "SRVFUETAQP-V2PK",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "30.04 GB",
+          "Creation Date": "Sep 15, 2025, 12:19:25 PM"
+        },
+        {
+          "Name": "SRVOMNIBDPRIN-tXHV",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "27.81 GB",
+          "Creation Date": "Sep 12, 2025, 4:13:53 PM"
+        },
+        {
+          "Name": "SRVOMNIVIRT-fS30",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "29.84 GB",
+          "Creation Date": "Sep 11, 2025, 3:23:56 PM"
+        },
+        {
+          "Name": "SRVOSEBI-yRbo",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "40.71 GB",
+          "Creation Date": "Sep 16, 2025, 8:15:45 AM"
+        },
+        {
+          "Name": "SRVVIROP-W1AM",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "29.53 GB",
+          "Creation Date": "Sep 16, 2025, 9:04:46 AM"
+        },
+        {
+          "Name": "SRVVIRTBD-PvZL",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "34.43 GB",
+          "Creation Date": "Sep 16, 2025, 8:41:55 AM"
+        }
+      ]
+    },
+    {
+      "tenant": "SONEPAR",
+      "resources": {
+        "total_vms": 2,
+        "vms_on": 2,
+        "vms_off": 0,
+        "total_vcpu": 8,
+        "total_ram_gb": 28.0,
+        "total_disk_gb": 110.3
+      },
+      "vms_list": [
+        {
+          "Name": "P-vFW-SONEPAR-jbyL",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "6.84 GB",
+          "Creation Date": "Jun 5, 2025, 9:39:40 PM"
+        },
+        {
+          "Name": "SON_PRXVSA01-vXYt",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 24.0,
+          "DISCO ASIGNADO": "103.5 GB",
+          "Creation Date": "Apr 30, 2025, 9:25:13 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "TAILOY",
+      "resources": {
+        "total_vms": 59,
+        "vms_on": 56,
+        "vms_off": 3,
+        "total_vcpu": 227,
+        "total_ram_gb": 735.9,
+        "total_disk_gb": 13615.1
+      },
+      "vms_list": [
+        {
+          "Name": "1 vHMC | 0.211-g9Tf",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "177.8 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "API - MOVILES|0.26-mx1o",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "58.58 GB",
+          "Creation Date": "Jul 14, 2022, 4:49:14 PM"
+        },
+        {
+          "Name": "C4-514a9a82-1fa8-4dc3-9e8a-74ee7ec34942 (6f5dee7a-5e53-4d41-bbdf-bd12d2d95683)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "96 MB",
+          "Creation Date": "Oct 13, 2025, 9:42:52 PM"
+        },
+        {
+          "Name": "C4-8195628d-a7c0-4e93-81ff-2af1bc6f5bf6 (7518b7b8-af18-44fd-95d1-bf17e1e79e0a)",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 0.0039,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Sep 26, 2025, 2:28:16 AM"
+        },
+        {
+          "Name": "DocuWare |0.30-dqLH",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "107.62 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "ECOMPRD |0.131-3wyH",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "172.71 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "FortiSIEM Colector |0.33-qhZ6",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "66.37 GB",
+          "Creation Date": "Dec 6, 2022, 8:30:22 AM"
+        },
+        {
+          "Name": "Geminis QAS-WM | 0.83-uu0z",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "28.15 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "INTRANET |0.55-kx6D",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "17.49 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "KRONOS 2 | 0.228-krpa",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "860.88 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "KRONOSAPP |0.221-W2wl",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "308.84 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "MASCARA_VTAS CORP |0.53-VHO5",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "51.86 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Mask RF - CD VES |0.237-o5M2",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "70.44 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "NEW Suplaweb | 0.75-2mv3",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "248.31 GB",
+          "Creation Date": "Apr 27, 2022, 1:04:21 PM"
+        },
+        {
+          "Name": "NEW Suplaweb.suplacorp.com.pe |0.75-0npx",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "248.54 GB",
+          "Creation Date": "Apr 27, 2022, 1:04:21 PM"
+        },
+        {
+          "Name": "NEW-VINETAS-AS/400|0-UrzO",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "16 GB",
+          "Creation Date": "Dec 10, 2022, 5:37:04 AM"
+        },
+        {
+          "Name": "OFIPLANEW 0.130-pJgi",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 45.0,
+          "DISCO ASIGNADO": "436.22 GB",
+          "Creation Date": "Sep 13, 2025, 11:21:40 AM"
+        },
+        {
+          "Name": "OPE PICKING PTL |0.58-g6qZ",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 12,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "629.56 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "PORTAL PROVEEDOR PRD 37-hkm5",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "61.93 GB",
+          "Creation Date": "Oct 11, 2025, 5:06:40 AM"
+        },
+        {
+          "Name": "PORTAL RRHH | 0.135-yAzB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 12,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "201.45 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "PRD-AWS-EXT | 0.138-8MnC",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "30.21 GB",
+          "Creation Date": "Jun 20, 2024, 1:49:34 AM"
+        },
+        {
+          "Name": "PRD-FACELECT |0.200-2187",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "201.8 GB",
+          "Creation Date": "Sep 29, 2024, 5:11:16 PM"
+        },
+        {
+          "Name": "PRD-Put To Wall | 0.201-DZNX",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "138.53 GB",
+          "Creation Date": "Jul 12, 2023, 5:31:26 AM"
+        },
+        {
+          "Name": "PRD-WSUS-DEV-QAS-FACELECT | 0.245-vGoU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "134.48 GB",
+          "Creation Date": "May 31, 2023, 9:04:50 AM"
+        },
+        {
+          "Name": "PRTSRV-RICOH | 0.134-sIIp",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "91.43 GB",
+          "Creation Date": "Mar 31, 2023, 11:05:02 AM"
+        },
+        {
+          "Name": "RPASERVER | 0.62-0E7C",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "321.87 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "RRHH | 0.61-vwcR",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "79.38 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SAPPIDEV|0.59-6O8d",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "922.72 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SAPPIPRD | 0.68-U0H9",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "918.58 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SAPROUTER | 0.43-lLVR",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 3.0,
+          "DISCO ASIGNADO": "37.39 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SAPROUTER | 0.43-NyM2",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 3.0,
+          "DISCO ASIGNADO": "37.29 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SERV - Listas Escolares | 0.173-pmX6",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "49.14 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SERV B2B DEV | 0.35-Pmep",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "17.07 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SERV B2B PRD | 0.171-fYnO",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 7.0,
+          "DISCO ASIGNADO": "18.03 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SERV MAIL POSTFIX 0.3-TXkH",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "34.82 GB",
+          "Creation Date": "Jul 25, 2025, 3:03:42 AM"
+        },
+        {
+          "Name": "SERV MOODLE .232-WzjB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "108.91 GB",
+          "Creation Date": "Aug 14, 2025, 6:19:44 PM"
+        },
+        {
+          "Name": "SERV RELAYS | 0.136-zLLx",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "7.79 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SERV-B2B-SUPLACORP-DEV | 0.11-eF7k",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 2.0,
+          "DISCO ASIGNADO": "18.28 GB",
+          "Creation Date": "Jan 5, 2023, 2:29:19 PM"
+        },
+        {
+          "Name": "SERV-B2B-SUPLACORP-PRD | 0.6-WWtV",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 7.0,
+          "DISCO ASIGNADO": "15.56 GB",
+          "Creation Date": "Jan 5, 2023, 2:32:02 PM"
+        },
+        {
+          "Name": "SFEPRD_NEW 0.64-PXY7",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 12.0,
+          "DISCO ASIGNADO": "938.84 GB",
+          "Creation Date": "Apr 15, 2022, 6:48:13 AM"
+        },
+        {
+          "Name": "SOPORTE MDA - PANASA-i2VC",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "147.85 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SRV-FORTIMANAGER|0.102-d01G",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "43.18 GB",
+          "Creation Date": "Mar 10, 2025, 6:04:15 AM"
+        },
+        {
+          "Name": "SRV-SERVICEDESK | 0.132-wrmU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 6,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "70.44 GB",
+          "Creation Date": "May 2, 2024, 7:41:50 AM"
+        },
+        {
+          "Name": "SUPLACentosOS7_SFTP_PRD|0.109-4aJm",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 1.0,
+          "DISCO ASIGNADO": "6.8 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SUPLACORP (0.247)-ffz8",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 32.0,
+          "DISCO ASIGNADO": "802.07 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SVR - FACT-BBVA-R.AVAYA-WINSHUTTLE | 0.126-z9m3",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 5.86,
+          "DISCO ASIGNADO": "116.06 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "SVR-ADDS01 | 1.14-biZ0",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "103.33 GB",
+          "Creation Date": "Apr 29, 2025, 3:24:17 AM"
+        },
+        {
+          "Name": "SVR-ADDS02 | 0.10-FPMS",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "100.1 GB",
+          "Creation Date": "Apr 29, 2025, 3:37:16 AM"
+        },
+        {
+          "Name": "SVR-GEMINIS PRD LUC | 0.54-h9Qh",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "38.25 GB",
+          "Creation Date": "Oct 5, 2024, 5:27:34 PM"
+        },
+        {
+          "Name": "SVR-GEMINIS QAS-SD | 0.57-SO5q",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 6.0,
+          "DISCO ASIGNADO": "36.53 GB",
+          "Creation Date": "Aug 29, 2024, 11:00:42 AM"
+        },
+        {
+          "Name": "SVR-PRINT-AS400 | 0.25-j5Du",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "29.75 GB",
+          "Creation Date": "Apr 12, 2025, 9:25:48 AM"
+        },
+        {
+          "Name": "SVR-SFTPNEW | 0.133-e0OI",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "21.75 GB",
+          "Creation Date": "Oct 18, 2025, 1:47:20 PM"
+        },
+        {
+          "Name": "TABLEAU BI | 0.162-LjRq",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 16,
+          "RAM | Asignada": 60.0,
+          "DISCO ASIGNADO": "727.2 GB",
+          "Creation Date": "Apr 28, 2022, 3:24:47 PM"
+        },
+        {
+          "Name": "Tailoy01 | 0.44-1fN7",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "1.74 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Tailoy02 |42-2GUv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "160.11 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Tailoy06 | 0.89-sCfW",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "1.24 TB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "WWW OVE REPLICA280723-6BLu",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "31.13 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "WWW1 | 0.14-ymzV",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "227.38 GB",
+          "Creation Date": "-"
+        },
+        {
+          "Name": "Zabbix | 0.225-WlfU",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 1,
+          "RAM | Asignada": 10.0,
+          "DISCO ASIGNADO": "16.62 GB",
+          "Creation Date": "-"
+        }
+      ]
+    },
+    {
+      "tenant": "claro-cloud-poc",
+      "resources": {
+        "total_vms": 6,
+        "vms_on": 5,
+        "vms_off": 1,
+        "total_vcpu": 20,
+        "total_ram_gb": 56.0,
+        "total_disk_gb": 834.0
+      },
+      "vms_list": [
+        {
+          "Name": "PA-VM-ESX-11.1.6-h4-exJv",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "50.19 GB",
+          "Creation Date": "Oct 29, 2025, 2:11:10 PM"
+        },
+        {
+          "Name": "SRVCLAROPOC01-5Dxl",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 2,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "676.06 GB",
+          "Creation Date": "Oct 29, 2024, 1:55:02 PM"
+        },
+        {
+          "Name": "Ubuntu-SV1-6NTN",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 8,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "50.77 GB",
+          "Creation Date": "Jul 14, 2025, 8:16:26 PM"
+        },
+        {
+          "Name": "vCPE-SDWAN-6nYX",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 4,
+          "RAM | Asignada": 16.0,
+          "DISCO ASIGNADO": "28.34 GB",
+          "Creation Date": "Jul 11, 2025, 4:15:21 PM"
+        },
+        {
+          "Name": "vFirewall-W2EB",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "7.71 GB",
+          "Creation Date": "Jul 9, 2025, 5:32:11 PM"
+        },
+        {
+          "Name": "vPBX-Ubuntu-wun5",
+          "POWER ON/OFF": "Powered On",
+          "vCPU": 2,
+          "RAM | Asignada": 4.0,
+          "DISCO ASIGNADO": "20.93 GB",
+          "Creation Date": "Jul 22, 2025, 10:18:31 PM"
+        }
+      ]
+    },
+    {
+      "tenant": "test_hp",
+      "resources": {
+        "total_vms": 3,
+        "vms_on": 0,
+        "vms_off": 3,
+        "total_vcpu": 8,
+        "total_ram_gb": 10.0,
+        "total_disk_gb": 26.8
+      },
+      "vms_list": [
+        {
+          "Name": "vm-test-eRNU",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 1.0,
+          "DISCO ASIGNADO": "13.76 GB",
+          "Creation Date": "Aug 13, 2025, 7:06:58 PM"
+        },
+        {
+          "Name": "vm2-wupU",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 1,
+          "RAM | Asignada": 1.0,
+          "DISCO ASIGNADO": "48 MB",
+          "Creation Date": "Aug 20, 2025, 3:53:49 PM"
+        },
+        {
+          "Name": "vm3-1JRz",
+          "POWER ON/OFF": "Powered Off",
+          "vCPU": 6,
+          "RAM | Asignada": 8.0,
+          "DISCO ASIGNADO": "12.96 GB",
+          "Creation Date": "Aug 20, 2025, 4:05:35 PM"
+        }
+      ]
+    }
+  ]
+}
